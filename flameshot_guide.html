@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flameshot 사용자 지정 단축키 설정 가이드 (GNOME)</title>
+    <style>
+        body {
+            font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', Roboto, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+        h2 {
+            font-size: 1.5em;
+        }
+        .step {
+            margin-bottom: 30px;
+            padding: 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            background-color: #fcfcfc;
+        }
+        .image-container {
+            text-align: center;
+            margin: 20px 0;
+            border: 1px solid #ddd;
+            padding: 10px;
+            background-color: #fff;
+            border-radius: 4px;
+        }
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+        .caption {
+            display: block;
+            margin-top: 10px;
+            font-size: 0.9em;
+            color: #666;
+            font-style: italic;
+        }
+        code {
+            background-color: #eee;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>📸 Flameshot 사용자 지정 단축키 설정 가이드 (GNOME 환경)</h1>
+    <p>Flameshot을 편리하게 사용하기 위해, <code>flameshot gui</code> 명령을 키보드 단축키에 연결하는 방법입니다. (GNOME 데스크탑 환경 기준)</p>
+
+    <div class="step">
+        <h2>1단계: 키보드 설정 접근</h2>
+        <p>시스템 설정에서 키보드 설정 메뉴로 이동합니다.</p>
+        <div class="image-container">
+            <img src="2025-11-28_09-02.png" alt="키보드 설정 접근 스크린샷">
+            <span class="caption">**설정 앱**에서 왼쪽 메뉴 중 **'키보드'**를 선택합니다.</span>
+        </div>
+    </div>
+
+    <div class="step">
+        <h2>2단계: 사용자 지정 단축키 설정 메뉴 진입</h2>
+        <p>사용자 정의 단축키를 추가하기 위한 메뉴로 들어갑니다.</p>
+        <div class="image-container">
+            <img src="2025-11-28_09-03.png" alt="바로 가기 사용자 설정 스크린샷">
+            <span class="caption">키보드 설정의 가장 아래쪽 **'바로 가기 보기 및 사용자 설정'**을 클릭합니다.</span>
+        </div>
+    </div>
+
+    <div class="step">
+        <h2>3단계: 새로운 바로 가기 추가</h2>
+        <p>사용자 지정 단축키 목록에서 새 단축키를 추가합니다.</p>
+        <div class="image-container">
+            <img src="2025-11-28_09-04.png" alt="새 바로 가기 추가 버튼 스크린샷">
+            <span class="caption">새로운 설정 창에서 중앙에 있는 **`+`** 버튼을 클릭합니다.</span>
+        </div>
+    </div>
+
+    <div class="step">
+        <h2>4단계: Flameshot 정보 입력 및 단축키 지정</h2>
+        <p>Flameshot 실행 명령어와 원하는 단축키를 연결합니다.</p>
+        <div class="image-container">
+            <img src="2025-11-28_09-06.png" alt="Flameshot 단축키 설정 화면 스크린샷">
+            <span class="caption">
+                **이름:** <code>screenshot</code> 입력 <br>
+                **명령:** <code>flameshot gui</code> 입력 <br>
+                **바로 가기:** 원하는 키 조합(예: Shift + Super + S)을 눌러 지정한 후 **'추가'**를 클릭합니다.
+            </span>
+        </div>
+    </div>
+
+    <div class="step">
+        <h2>*참고: 한/영 입력 소스 설정</h2>
+        <p>이 설정은 Flameshot 단축키와는 별개로, 키보드 입력 언어(한글/영어 등)를 관리하는 섹션입니다. 입력 소스 전환 방식이나 추가 언어를 설정할 때 사용됩니다.</p>
+        <div class="image-container">
+            <img src="2025-11-28_09-08.png" alt="한/영 입력 소스 설정 화면 스크린샷">
+            <span class="caption">입력 소스 전환 방식과 창마다 별개의 입력 소스를 사용할지 여부를 설정하는 화면입니다.</span>
+        </div>
+    </div>
+
+    <p style="text-align: center; margin-top: 40px;">Flameshot 단축키 설정이 완료되었습니다. 지정하신 단축키를 눌러 캡처 기능을 실행해 보세요.</p>
+</div>
+
+</body>
+</html>
